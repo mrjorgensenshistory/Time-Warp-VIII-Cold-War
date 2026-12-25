@@ -54,7 +54,7 @@ Korea-only plan and banked) · `build/` (engine, routes, build, worksheet, quote
 8. **Worksheet** copies the VII sheet with the new names; Q3 asks for a Cold War event the person could not control; Q4 asks who
    actually got to decide something in a war nobody declared, and who paid.
 9. **Game name / tracker**: `Time Warp VIII Cold War`; the deployed ACE Game Tracker script files unmapped names to their own sheet.
-   One 99999 test row is posted at go-live (QC record); delete it before class.
+   One 99999 test row was posted at go-live (see QC record); delete it before class. Sheet: Tracker — Time Warp VIII Cold War (25-26).
 10. **Rubin**: the Holocaust is two plain intro lines; no game-over sits on the Holocaust slides; the first sergeant is never named.
 11. **Kovic**: the house is "a new house in a new suburb, built for families like ours"; the GI Bill lives in `terms` and a game-over
     fact because VA financing of 227 Toronto Ave is unverified. Two memoir sentences used, flagged for fair use.

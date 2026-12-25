@@ -48,3 +48,13 @@ names, 42 timeline ticks drawn, year marks 1945–1966, background photo loads.
 ## Not tested
 A student Chromebook; the three MP3s playing in the headless run (verified as files, played live in VII); the live tracker row (posted
 at go-live, see below); IX.
+
+## Go-live, 12/24 evening (Pacific)
+- Repo `mrjorgensenshistory/Time-Warp-VIII-Cold-War` created public, Pages enabled (legacy build, main / root), build status `built`.
+- Live HEAD check: index, five route pages, worksheet PDF, three MP3s, all 137 referenced photos, 6 shared backgrounds and 34 GIFs
+  → 177 assets, all 200.
+- One real run on the live Kovic page as 99999 "Test / Delete Me", Period 4: 25 slides to the review slide, one POST to the ACE Game
+  Tracker, price.mp3 played (23.9 s in, then faded at review). The tracker script created `Tracker — Time Warp VIII Cold War (25-26)`
+  in Drive (id `11QOQ_BAT64eVnkQLrizW5oM64I_WP945snBNbbF4FEQ`); the row reads Period 4 · 99999 · Test · Delete Me · Ron Kovic ·
+  score 100 · 3:18. **Mike: delete the 99999 row before class.**
+- Live URL: https://mrjorgensenshistory.github.io/Time-Warp-VIII-Cold-War/
