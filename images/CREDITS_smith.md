@@ -1,0 +1,45 @@
+# Photo credits — Smith route (Time Warp VIII)
+
+All files public domain or US-government works. Downloaded 2026-12-24, resized with Pillow to max width 1600 px, JPEG q82 (files smaller than
+that were kept at native size and not upscaled). Rights codes: **NARA** = National Archives / US federal work (PD-USGov) · **USIA** = US Information
+Agency photo in NARA custody (PD-USGov) · **DoD/Army/Navy** = US armed forces photo (PD-USGov) · **Senate** = U.S. Senate Historical Office /
+U.S. Senate Collection (US Congress work, PD per Commons practice; the credit line is the only rights statement) · **LOC-H&E** = Library of
+Congress Harris & Ewing collection, no known restrictions · **LOC-BIOG** = Library of Congress Biographical File, no known restrictions ·
+**LOC-USN&WR** = Library of Congress U.S. News & World Report collection, "No known restrictions on publication" · **LOC-NYWT&S** = Library of
+Congress New York World-Telegram & Sun collection, Commons: no known copyright restriction · **Eisenhower Library** = presidential library
+copy of a USIA photo (PD-USGov) · **PD-document** = scan of a US government document. Commons files were fetched through the Special:FilePath
+endpoint at 1600 px or below.
+
+No PD image exists of the 1948 or 1954 Maine primaries or of Skowhegan in her lifetime; those beats use her own portraits. The card is a
+700×700 head crop of the Senate Historical Office portrait.
+
+| file | shows | source / catalog ID | URL | rights | slide |
+|---|---|---|---|---|---|
+| `card_smith.jpg` | Margaret Chase Smith, head-and-shoulders portrait (pearls), 700×700 crop of `smith_senate_portrait.jpg` | U.S. Senate Historical Office, as served on history.house.gov | https://commons.wikimedia.org/wiki/File:Margaret_Chase_Smith.jpg | Senate | hub card / intro |
+| `smith_senate_portrait.jpg` | Senator Margaret Chase Smith, studio portrait, before 1973 | U.S. Senate Historical Office | https://commons.wikimedia.org/wiki/File:Margaret_Chase_Smith.jpg | Senate | m0, m28 |
+| `smith_1940_sworn.jpg` | Rep. Margaret Chase Smith sworn in by Speaker William Bankhead, with Rep. James C. Oliver, June 10, 1940 | Library of Congress, Harris & Ewing, LCCN 2016877730, hec 28784 | https://www.loc.gov/item/2016877730/ | LOC-H&E | m2 |
+| `smith_1943.jpg` | Margaret Chase Smith, signed portrait, 2nd District Maine, 1943 | Library of Congress BIOG FILE, LC-USZ62-42661 (cph 3a42977) | https://www.loc.gov/item/2004672779/ ; https://commons.wikimedia.org/wiki/File:Margaret_Chase_Smith_1943.jpg | LOC-BIOG | m1, m10 |
+| `smith_truman.jpg` | President Harry S. Truman, official portrait | NARA 530677 | https://commons.wikimedia.org/wiki/File:Harry_S._Truman_-_NARA_-_530677.jpg | NARA | m3 |
+| `smith_nato_1949.jpg` | President Truman signing the document implementing the North Atlantic Treaty at his desk in the Oval Office, 1949 | NARA 200163 (Truman Library) | https://commons.wikimedia.org/wiki/File:Photograph_of_President_Truman_signing_the_document_implementing_the_North_Atlantic_Treaty_at_his_desk_in_the_Oval..._-_NARA_-_200163.jpg | NARA | m4 |
+| `smith_baker_1946.jpg` | Operation Crossroads "Baker" underwater atomic test, Bikini, July 25, 1946 — stands in for the Soviet test, of which no PD US photograph exists | US Department of Defense / Navy | https://commons.wikimedia.org/wiki/File:Operation_Crossroads_Baker_Edit.jpg | DoD/Navy | m5 |
+| `smith_hiss_1950.jpg` | Alger Hiss testifying, 1950 (native size 385×300) | New York World-Telegram & Sun, Library of Congress cph 3c30365 | https://commons.wikimedia.org/wiki/File:Alger_Hiss_(1950).jpg | LOC-NYWT&S | m6 |
+| `smith_mccarthy_usia.jpg` | Senator Joseph R. McCarthy, ca. 1954 (native size 497×382) | USIA, National Archives (Treasures of Congress exhibit) | https://commons.wikimedia.org/wiki/File:Senator_Joseph_R._McCarthy,_ca._1954.png | USIA | m7 |
+| `smith_photostat_1950.jpg` | McCarthy holding up a photostat of the Daily Worker during the Tydings hearings, spring 1950 (native size 432×341) | Eisenhower Library 78-14-1-14, source USIA | https://www.eisenhowerlibrary.gov/index.php/media/3147 | Eisenhower Library (USIA) | m8 |
+| `smith_senate_1950.jpg` | Senator Margaret Chase Smith, dated 1950 by the Senate Historical Office (native size 400×586) | U.S. Senate Historical Office, me_1950_smith | https://www.senate.gov/artandhistory/history/common/slideshow/SmithMargaretChase.htm | Senate | m9 |
+| `smith_portrait_usia.jpg` | Senator Margaret Chase Smith seated with papers beside a man in a library, c. 1950 (USIA caption names only her) | USIA, RG 306-PS-50-2756, NARA 6802716 (via DPLA) | https://commons.wikimedia.org/wiki/File:Senator_Margaret_Chase_Smith_-_DPLA_-_ef8774428a33fc7a994205499ba5ca21.jpg | USIA | m14 |
+| `smith_mccarthy_mic_1954.jpg` | Senator Joseph McCarthy standing at a microphone with two other men, 1954 | Library of Congress, U.S. News & World Report, LC-DIG-ds-07186 | https://www.loc.gov/item/2015647009/ | LOC-USN&WR | m11, m27 |
+| `smith_declaration_1950.jpg` | First page of the Declaration of Conscience, June 1, 1950, as reprinted from the Congressional Record (pp. 7894–95) in the Senate's classic-speeches volume; rendered from the Senate PDF at 150 dpi | U.S. Senate, SmithDeclaration.pdf | https://www.senate.gov/artandhistory/history/resources/pdf/SmithDeclaration.pdf | PD-document | m12 |
+| `smith_declaration_1950_p2.jpg` | Second page of the same reprint (the four rights; the Four Horsemen of Calumny) | U.S. Senate, SmithDeclaration.pdf | https://www.senate.gov/artandhistory/history/resources/pdf/SmithDeclaration.pdf | PD-document | m13 |
+| `smith_task_force_smith_1950.jpg` | Task Force Smith, 24th Infantry Division, arriving at Taejon station, Korea, July 2, 1950 | US Army | https://commons.wikimedia.org/wiki/File:Task_Force_Smith.jpg | DoD/Army | m15 |
+| `smith_inchon_1950.jpg` | Gen. Douglas MacArthur watching the Inchon landing from USS Mount McKinley, Sept 15, 1950 | US Army / NARA | https://commons.wikimedia.org/wiki/File:IncheonLandingMcArthur.jpg | DoD/Army | m16 |
+| `smith_hungnam_1950.jpg` | North Korean refugees crowd the decks of a South Korean LST during the evacuation of Hungnam, Dec 1950 | US Navy, DoD HD-SN-99-03139 (NARA 520782) | https://commons.wikimedia.org/wiki/File:North_Korean_refugees_use_anything_that_will_float_to_evacuate_Hungnam_HD-SN-99-03139.jpg | DoD/Navy | m17 |
+| `smith_wake_1950.jpg` | President Truman and General MacArthur at Wake Island, Oct 15, 1950 | US Army / Truman Library | https://commons.wikimedia.org/wiki/File:MacArthur_Truman_Wake_Island.jpg | NARA | m18 |
+| `smith_ike_1952.jpg` | Dwight D. Eisenhower, 1952 campaign portrait | US Army / Eisenhower Library | https://commons.wikimedia.org/wiki/File:Dwight_David_Eisenhower_1952_crop.jpg | NARA | m19 |
+| `smith_hearings_1954.jpg` | A witness stands beside a stack of papers at the Army–McCarthy hearings, Senate Caucus Room, 1954 (TV cameras behind) | Library of Congress, U.S. News & World Report, LC-DIG-ppmsca-51684 | https://www.loc.gov/item/2017647547/ | LOC-USN&WR | m20 |
+| `smith_rosenbergs_1951.jpg` | Julius and Ethel Rosenberg, separated by a wire screen, leaving the U.S. Court House after the guilty verdict, 1951 (Roger Higgins) | New York World-Telegram & Sun, Library of Congress cph 3c17772 | https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg | LOC-NYWT&S | m21 |
+| `smith_armistice_1953.jpg` | Signing of the Korean armistice, Panmunjom, July 27, 1953 | US Army / NARA | https://commons.wikimedia.org/wiki/File:Korean_War_armistice_agreement_1953.jpg | DoD/Army | m22 |
+| `smith_welch_mccarthy_1954.jpg` | Joseph Welch (seated) and Senator McCarthy (standing), Army–McCarthy hearings, June 9, 1954 (native size 600×402) | U.S. Senate Collection / Senate Historical Office | https://commons.wikimedia.org/wiki/File:Welch-McCarthy-Hearings.jpg ; http://www.senate.gov/artandhistory/history/resources/graphic/xlarge/Welch_McCarthy.jpg | Senate | m23 |
+| `smith_1961_usnwr.jpg` | Portrait of Senator Margaret Chase Smith of Maine, Jan 11, 1961 (WKL) | Library of Congress, U.S. News & World Report, LC-DIG-ppmsca-99930 | https://www.loc.gov/item/2026160342/ | LOC-USN&WR | m24 |
+| `smith_face_the_nation_1956.jpg` | Eleanor Roosevelt and Margaret Chase Smith on CBS's Face the Nation, Washington, 1956 — stands for her 1954–56 television work | NARA 195998 | https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_and_Margaret_Chase_Smith_on_Face_the_Nation_in_Washington_Washington,_D.C_-_NARA_-_195998.jpg | NARA | m25 |
+| `smith_res301_1954.jpg` | Senate Resolution 301, Dec 2, 1954, condemning Senator McCarthy (document; native size 500×312) | NARA, RG 46, SEN 83A-B4, Milestone Documents doc 86 | https://www.archives.gov/milestone-documents/censure-of-senator-joseph-mccarthy | PD-document | m26 |
+| `smith_1971.jpg` | Senator Margaret Chase Smith, official portrait, Congressional Pictorial Directory, 1971 | US Congress | https://commons.wikimedia.org/wiki/File:Margaret_C_Smith.jpg | PD-USGov | m29 (end) |
